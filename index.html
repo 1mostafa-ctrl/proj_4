@@ -1,405 +1,972 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <title>Byron Bay Wildlife Sanctuary</title>
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom & Petal</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/all.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,700;0,900;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap"
-        rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,700;0,900;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap"
-        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-
-    <header>
-        <div class="header-space">
-            <div class="container space-1">
-                <div>
-                    <a href="#">Our Conservation</a>
-                    <a href="#">Animal Habitats</a>
-                    <a href="#">Our Mission</a>
-                    <a href="#">Visitor Guide</a>
-                </div>
-                <div>
-                    <a href="#">Book Tickets</a>
-                    <a href="#">Contact Us</a>
-                    <a href="#" class="i-1"><i class="fab fa-facebook"></i></a>
-                    <a href="#" class="i-1"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="i-1"><i class="fab fa-twitter"></i></a>
-                    <a href="#" class="i-1"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="#" class="i-1"><i class="fab fa-youtube"></i></a>
-                </div>
-            </div> <!-- /container space-1 -->
-            <hr>
-            <div class="container space-2">
-                <div class="left-space">
-                    <a href="#"><img src="images/horizontal+logo-01.webp" alt="logo" width="250px" height="70px"
-                            alt="Wildlife Sanctuary Zoo"></a>
-                </div> <!-- /left-space -->
-                <div class="center-space">
-                    <nav>
-                        <ul>
-                            <li><a href="#" class="link-center">Home</a></li>
-                            <li><a href="#" class="link-center">Animals</a></li>
-                            <li><a href="#" class="link-center">Exhibits</a></li>
-                            <li><a href="#" class="link-center">Events</a></li>
-                            <li class="main-menue">
-                                <a href="#" class="link-center">Plan Your Visit<i
-                                        class="fas fa-angle-down angle"></i></a>
-                                <div class="drop-menue">
-                                    <ul>
-                                        <li class="first-li">Visitor Info</li>
-                                        <li><a href="" class="link-drop">Tickets</a></li>
-                                        <li><a href="" class="link-drop">Directions</a></li>
-                                        <li><a href="" class="link-drop">Accessibility</a></li>
-                                        <li><a href="" class="link-drop">Group Visits</a></li>
-                                    </ul>
-                                    <ul>
-                                        <li class="first-li">BLog</li>
-                                        <li><a href="" class="link-drop">Programs</a></li>
-                                        <li><a href="" class="link-drop">Zoo Camps</a></li>
-                                    </ul>
-                                </div> <!-- /drop-menue -->
-                            </li> <!-- /main-menue -->
-                            <li><a href="#" class="link-center">Membership</a></li>
-                        </ul>
-                    </nav>
-                </div> <!-- /center-space -->
-                <div class="right-space">
-                    <a href="#"><i class="fas fa-search"></i></a>
-                    <a href="#"><i class="far fa-user"></i></a>
-                    <a href="#" class="bag"><i class="fas fa-shopping-cart"></i></a>
-                </div> <!-- /right-space -->
-            </div> <!-- /container space-2 -->
-            <div class="space-3">
-                <p>Summer Adventure Awaits! Explore Our Wildlife Wonders & Save 25% On Family Season Passes <a href="#"> Book Now</a></p>
-            </div>
-        </div> <!-- /header-space -->
-    </header>
-
-    <!-- //////////////////////////////////////////////////// end header //////////////////////////////////////////////////// -->
-
     <main>
-        <div class="intro">
-            <div class="intro-text">
-                <span>Wildlife Encounters</span>
-                <h1>Explore Wild Worlds</h1>
-                <p>Home to over 500 species from around the world. Our sanctuary creates unforgettable experiences that
-                    connect you with wildlife and inspire conservation action.</p>
-                <a href="#">Explore Animals</a>
-            </div> <!-- /intro-text -->
-        </div> <!-- /intro -->
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light px-3 fixed-top" style="background-color:#f8f5f0;">
+                <div class="container-fluid">
+                    <img src="images/logo.webp" alt="Bloom & Petal Logo" width="70px" height="70px"
+                        style="object-fit: cover; border-radius: 50%;">
+                    <a class="navbar-brand fs-3 border-end border-secondary pe-3 border-2" href="#"
+                        style="color: var(--primary-color);"><b>&nbsp Bloom & Petal</b></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">About Us</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Collections
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#">ROSES</a></li>
+                                    <li><a class="dropdown-item" href="#">TULIPS</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">WEDDING BOUQUETS</a></li>
+                                    <li><a class="dropdown-item" href="#">SEASONAL FLOWERS</a></li>
+                                    <li><a class="dropdown-item" href="#">SUCCULENTS</a></li>
+                                    <li><a class="dropdown-item" href="#">MORE...</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Services</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex">
+                            <input class="form-control me-2" type="search" placeholder="Search flowers..."
+                                aria-label="Search">
+                            <button class="btn me-2" type="submit"
+                                style="background-color: #c8a2c8; color: white;">Search</button>
+                            <button class="btn btn" style="border-color: #c8a2c8; color: #c8a2c8;"
+                                data-bs-toggle="modal" data-bs-target="#loginModal" type="button">Login</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+            <div class="modal fade" id="loginModal" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h4 class="modal-title">Log in</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                                <input type="email" class="form-control" id="exampleFormControlInput1"
+                                    placeholder="Enter your email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">Password</label>
+                                <input type="password" class="form-control" id="exampleFormControlInput1"
+                                    placeholder="****">
+                            </div>
+                            <input type="checkbox"> Remember me
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn w-100" style="background-color: #c8a2c8; color: white;"
+                                data-bs-dismiss="modal">Log in</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" style="height: 100vh;">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                    <img src="https://images.pexels.com/photos/931162/pexels-photo-931162.jpeg"
+                        class="d-block w-100 h-100" alt="Rose bouquet" style="object-fit: cover;">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light"
+                            style="background-color: rgba(43, 43, 43, 0.664);">
+                            <h4 class="fs-5 fs-md-3">ROSES COLLECTION</h4>
+                            <p class="fs-6 fs-md-5">Our premium roses 🌹 are cultivated with care. Each bloom tells a
+                                story of love and elegance.</p>
+                            <button class="btn btn-outline me-2 text-light" style="border-color: #c8a2c8;">Order
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="https://images.pexels.com/photos/1440476/pexels-photo-1440476.jpeg"
+                        class="d-block w-100 h-100" alt="Tulip field" style="object-fit: cover;">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light"
+                            style="background-color: rgba(43, 43, 43, 0.664);">
+                            <h4 class="fs-5 fs-md-3">SPRING TULIPS</h4>
+                            <p class="fs-6 fs-md-5">Brighten your space with our vibrant tulips 🌷! Fresh from the
+                                greenhouse, full of color and joy.</p>
+                            <button class="btn btn-outline me-2 text-light" style="border-color: #c8a2c8;">Order
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="images/imge1.webp" class="d-block w-100 h-100" alt="Wedding bouquet"
+                        style="object-fit: cover;">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light"
+                            style="background-color: rgba(43, 43, 43, 0.664);">
+                            <h4 class="fs-5 fs-md-3">WEDDING BOUQUETS</h4>
+                            <p class="fs-6 fs-md-5">Dreamy wedding bouquets 💐 crafted to perfection. Let us make your
+                                special day unforgettable with flowers.</p>
+                            <button class="btn btn-outline me-2 text-light" style="border-color: #c8a2c8;">Order
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="images/imgo2.jpg" class="d-block w-100 h-100" alt="Floral arrangement"
+                        style="object-fit: cover;">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light"
+                            style="background-color: rgba(43, 43, 43, 0.664);">
+                            <h4 class="fs-5 fs-md-3">EXOTIC BLOOMS</h4>
+                            <p class="fs-6 fs-md-5">Discover rare and exotic flowers 🌺. Each arrangement is a unique
+                                masterpiece of nature's beauty.</p>
+                            <button class="btn btn-outline me-2 text-light" style="border-color: #c8a2c8;">Order
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div
+            class="d-flex flex-column position-fixed top-50 end-0 translate-middle-y me-2 gap-3 social-icons opacity-50">
+            <a href="#" class="text-purple"><i class="fab fa-facebook-square fa-2x "></i></a>
+            <a href="#" class="text-purple"><i class="fab fa-twitter-square  fa-2x"></i></a>
+            <a href="#" class="text-purple"><i class="fab fa-whatsapp-square  fa-2x"></i></a>
+            <a href="#" class="text-purple"><i class="fab fa-instagram-square  fa-2x"></i></a>
+            <a href="#" class="text-purple"><i class="fab fa-pinterest-square  fa-2x"></i></a>
+        </div>
     </main>
 
-    <!-- //////////////////////////////////////////////////// end main //////////////////////////////////////////////////// -->
+    <section>
+        <div class="container-fluid rounded p-3" style="background: linear-gradient(to top, #a8d5ba, #e6f4ea);">
+            <h3 style="color: var(--primary-color);"><b>Welcome to Bloom & Petal</b></h3>
+            <p class="text-dark">Welcome to Bloom & Petal - Where every petal tells a story and every bouquet is a
+                masterpiece. We blend nature's finest blooms with artistic design to create arrangements that speak to
+                the heart. Whether you're celebrating love, expressing sympathy, or simply brightening your day, our
+                flowers are cultivated with passion and arranged with precision. Experience the elegance of nature,
+                delivered fresh to your door.</p>
+            <button type="button" class="btn text-light" style="background-color: #c8a2c8;">Our Story</button>
+        </div>
+        <hr>
 
-    <section class="section-one">
-        <div class="container types">
-            <div class="div1">
-                <img src="images/photo-1562569633-622303bafef5.avif" alt="African lion">
-                <div class="type">
-                    <h2>Mammals</h2>
-                    <a href="#">Explore Now</a>
-                </div>
-            </div> <!-- /div1 -->
-            <div class="div1">
-                <img src="images/photo-1695736338019-d9258f713e68.avif" alt="Colorful parrot">
-                <div class="type">
-                    <h2>Birds</h2>
-                    <a href="#">Explore Now</a>
-                </div>
-            </div> <!-- /div1 -->
-            <div class="div3">
-                <img src="images/photo-1610604695612-ae85d1a6e54e.avif" alt="Green iguana">
-                <div class="type">
-                    <h2>Reptiles</h2>
-                    <a href="#">Explore Now</a>
-                </div> <!-- /type -->
-            </div> <!-- /div3 -->
-        </div> <!-- /container types -->
-    </section> <!-- /section-one -->
+        <div class="container-fluid rounded p-5 " style="background-color: #d4a5c1;">
+            <h3 class="text-light text-center "><i><b>Our Floral Specialties</b></i></h3>
+        </div>
 
-    <!-- //////////////////////////////////////////////////// end section-one //////////////////////////////////////////////////// -->
-
-    <section class="section-two">
-        <div class="container animal-space">
-            <div class="Animal">
-                <h2>Featured Animals This Week</h2>
-                <div class="ANIMAL-type">
-                    <a href="#">Mammals</a>
-                    <a href="#" class="link-select">Birds</a>
-                    <a href="#">Reptiles</a>
-                    <a href="#">Aquatic</a>
-                </div> <!-- /ANIMAL-type -->
-            </div> <!-- /Animal -->
-            <div class="ANimals">
-                <div class="div1-sec2">
-                    <img class="img1" src="images/byron bay.jpg">
-                    <div class="icon">
-                        <a href="#"><i class="fas fa-camera"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div> <!-- /icon -->
-                    <a href="#">Freedom - Bald Eagle</a>
-                    <p>Status: Least Concern <span> Mountains</span></p>
+        <div class="accordion mt-4" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button collapsed text-secondary shadow-none border-bottom border-secondary"
+                        style="background-color: rgb(240, 230, 235);" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                        Seasonal Bouquets
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse " aria-labelledby="headingOne"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Freshly crafted arrangements using the finest seasonal blooms. Our designers create harmonious
+                        compositions that capture the essence of each season, from spring tulips to autumn
+                        chrysanthemums. Each bouquet is hand-tied and delivered at peak freshness.
+                    </div>
                 </div>
-                <div class="div2-sec2">
-                    <img class="img2" src="images/byron bay.jpg">
-                    <div class="icon">
-                        <a href="#"><i class="fas fa-camera"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div> <!-- /icon -->
-                    <a href="#">Rio - Scarlet Macaw</a>
-                    <p>Status: Least Concern <span> Rainforest</span></p>
-                </div>
-                <div class="div3-sec2">
-                    <img class="img3" src="images/byron bay.jpg">
-                    <div class="icon">
-                        <a href="#"><i class="fas fa-camera"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div> <!-- /icon -->
-                    <a href="#">Royal - Indian Peacock</a>
-                    <p>Status: Least Concern <span> Forests</span></p>
-                </div>
-                <div class="div4-sec2">
-                    <img class="img4" src="images/byron bay.jpg">
-                    <div class="icon">
-                        <a href="#"><i class="fas fa-camera"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div> <!-- /icon -->
-                    <a href="#">Pablo - Humboldt Penguin</a>
-                    <p>Status: Vulnerable <span> Coastal</span></p>
-                </div>
-            </div> <!-- /ANimals -->
-            <a href="" class="left"><i class="fas fa-chevron-left"></i></a>
-            <a href="" class="right"><i class="fas fa-chevron-right"></i></a>
-        </div> <!-- /container animal-space -->
-    </section> <!-- /section-two -->
-
-    <!-- //////////////////////////////////////////////////// end section-two //////////////////////////////////////////////////// -->
-
-    <section class="sec-3">
-        <div class="animal-sec3">
-            <h2>Visitor Testimonials</h2>
-            <p>Every visit to our zoo creates unique memories and connections with wildlife. Read what our visitors have
-                to say about their experiences with our amazing animals and conservation efforts.</p>
-            <div>
-                <img src="images/family.webp"
-                    alt="Family enjoying zoo visit">
-                <div class="family-sec3">
-                    <h4>The Johnson Family</h4>
-                    <p>Annual Pass Holders</p>
-                </div> <!-- /family-sec3 -->
             </div>
-            <a href="" class="left"><i class="fas fa-chevron-left"></i></a>
-            <a href="" class="right"><i class="fas fa-chevron-right"></i></a>
-        </div> <!-- /animal-sec3 -->
-    </section> <!-- /sec-3 -->
-
-    <!-- //////////////////////////////////////////////////// end section-three //////////////////////////////////////////////////// -->
-
-    <section class="sec-4">
-        <div class="container animal-space animal-sec4">
-            <div class="Animal info-sec4">
-                <h2>Animals You Might Like</h2>
-            </div> <!-- /Animal info-sec4 -->
-            <div class="ANimals">
-                <div>
-                    <img src="images/elephant.avif" alt="African Elephant">
-                    <div class="icon">
-                        <a href="#"><i class="fas fa-map-marker-alt"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div> <!-- /icon -->
-                    <a href="#">African Elephant + Herd</a>
-                    <p>Status: Endangered <span>Savanna</span></p>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button
+                        class="accordion-button collapsed text-secondary shadow-none  border-bottom border-secondary"
+                        style="background-color: rgb(240, 230, 235);" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Wedding & Event Flowers
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Complete floral design services for weddings and special events. From bridal bouquets and
+                        centerpieces to ceremony arches and venue decorations, we work closely with you to create a
+                        cohesive floral theme that matches your vision and enhances your special day.
+                    </div>
                 </div>
-                <div>
-                    <img src="images/bear.avif" alt="Polar Bear">
-                    <div class="icon">
-                        <a href="#"><i class="fas fa-map-marker-alt"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div> <!-- /icon -->
-                    <a href="#">Polar Bear + Cubs</a>
-                    <p>Status: Vulnerable <span>Arctic</span></p>
-                </div>
-                <div>
-                    <img src="images/gorilla.avif" alt="Gorilla">
-                    <div class="icon">
-                        <a href="#"><i class="fas fa-map-marker-alt"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div> <!-- /icon -->
-                    <a href="#">Mountain Gorilla + Family</a>
-                    <p>Status: Endangered <span>Rainforest</span></p>
-                </div>
-                <div>
-                    <img src="images/giraffe.avif" alt="Giraffe">
-                    <div class="icon">
-                        <a href="#"><i class="fas fa-map-marker-alt"></i></a>
-                        <a href="#"><i class="far fa-heart"></i></a>
-                        <a href="#"><i class="fas fa-info-circle"></i></a>
-                    </div> <!-- /icon -->
-                    <a href="#">Giraffe Feeding + Encounter</a>
-                    <p>Feeding: 11:00 AM <span>Savanna</span></p>
-                </div>
-            </div> <!-- /ANimals -->
-            <a href="" class="left"><i class="fas fa-chevron-left"></i></a>
-            <a href="" class="right"><i class="fas fa-chevron-right"></i></a>
-        </div> <!-- /container animal-space animal-sec4 -->
-    </section> <!-- /sec-4 -->
-
-    <!-- //////////////////////////////////////////////////// end section-four //////////////////////////////////////////////////// -->
-
-    <section class="sec-5">
-        <h2>Latest News</h2>
-        <div class="container news-sec5">
-            <div>
-                <img src="images/smallE.avif" alt="New Baby Elephant">
-                <span>Animal Updates</span>
-                <a href="#">New Baby Elephant Born at Zoo</a>
-                <p>We're excited to announce the birth of a new baby elephant. The mother and calf are both doing well
-                    under our care team's supervision..</p>
-                <a href="#" class="Readmore">Read More</a>
             </div>
-            <div>
-                <img src="images/panda.avif"
-                    alt="Wildlife Conservation">
-                <span>Conservation News</span>
-                <a href="#">New Wildlife Conservation Project</a>
-                <p>Our zoo has partnered with local organizations to launch a new conservation initiative to protect
-                    endangered species in their natural habitats..</p>
-                <a href="#" class="Readmore">Read More</a>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed text-secondary shadow-none border-bottom border-secondary"
+                        style="background-color: rgb(240, 230, 235);" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Subscription Services
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Regular floral deliveries to keep your home or office blooming year-round. Choose from weekly,
+                        bi-weekly, or monthly subscriptions, with options for seasonal rotations, color themes, or
+                        surprise arrangements. Perfect for gifting or personal enjoyment.
+                    </div>
+                </div>
             </div>
-            <div>
-                <img src="images/event.jpg" alt="Night Safari Event">
-                <span>Events & Programs</span>
-                <a href="#">Summer Night Safari Events Schedule</a>
-                <p>Join us for our special summer night safari events. Experience the zoo after hours with guided tours
-                    and special animal encounters..</p>
-                <a href="#" class="Readmore">Read More</a>
+        </div>
+        <hr>
+    </section>
+
+    <section>
+        <div class="container-fluid rounded p-4 " style="background-color: #d4a5c1;">
+            <h3 class="text-light text-center"><i><b>Flower Care Guide</b></i></h3>
+        </div>
+        <div class="container-fluid rounded p-3" style="background: linear-gradient(to top, #a8d5ba, #e6f4ea);">
+            <span class="text-dark fs-4"><b>Learn how to keep your flowers fresh</b></span>
+            <span class="fs-4" style="color: #c8a2c8;"><b>&nbsp Read Tips</b></span><br>
+
+            <button type="button" class="btn text-light copyBtn" data-bs-toggle="modal" data-bs-target="#careModal1"
+                style="background-color: #c8a2c8;">
+                Copy Tips
+            </button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel d-none">Copied!</span>
+
+            <br><br>
+            <div class="modal fade" id="careModal1" tabindex="-1" aria-labelledby="careModalLabel1" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom">
+                            <h5 class="modal-title" style="color: #c8a2c8;"><i>Flower Care</i></h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            Flower care tips copied to clipboard!
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div> <!-- /container news-sec5 -->
-    </section> <!-- /sec-5 -->
+            <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;"
+                placeholder="Enter your notes or translate flower care instructions..."></textarea>
+        </div>
+        <hr>
 
-    <!-- //////////////////////////////////////////////////// end section-five //////////////////////////////////////////////////// -->
+        <div class="container-fluid rounded p-4 " style="background-color: #d4a5c1;">
+            <h3 class="text-light text-center"><i><b>Flower Symbolism Guide</b></i></h3>
+        </div>
+        <div class="container-fluid rounded p-3" style="background: linear-gradient(to top, #a8d5ba, #e6f4ea);">
+            <span class="text-dark fs-4"><b>Discover what different flowers mean</b></span>
+            <span class="fs-4" style="color: #c8a2c8;"><b>&nbsp Explore Meanings</b></span><br>
 
-    <section class="sec-6">
-        <div class="container access-sec6">
-            <div>
-                <div>
-                    <i class="fas fa-truck"></i>
-                    <i class="fas fa-truck" id="icon"></i>
+            <button type="button" class="btn text-light copyBtn" data-bs-toggle="modal" data-bs-target="#symbolismModal"
+                style="background-color: #c8a2c8;">
+                Copy Guide
+            </button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel d-none">Copied!</span>
+
+            <br><br>
+            <div class="modal fade" id="symbolismModal" tabindex="-1" aria-labelledby="symbolismModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom">
+                            <h5 class="modal-title" style="color: #c8a2c8;"><i>Flower Meanings</i></h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            Flower symbolism guide copied!
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
                 </div>
-                <h3>Fast & Easy Access</h3>
-                <p>Quick entry with online tickets</p>
             </div>
-            <div>
-                <div>
-                    <i class="fas fa-money-check-alt"></i>
-                    <i class="fas fa-money-check-alt" id="icon"></i>
+            <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;"
+                placeholder="Explore flower meanings..."></textarea>
+        </div>
+        <hr>
+
+        <div class="container-fluid rounded p-4 " style="background-color: #d4a5c1;">
+            <h3 class="text-light text-center"><i><b>Seasonal Availability</b></i></h3>
+        </div>
+        <div class="container-fluid rounded p-3" style="background: linear-gradient(to top, #a8d5ba, #e6f4ea);">
+            <span class="text-dark fs-4"><b>What's in season now?</b></span>
+            <span class="fs-4" style="color: #c8a2c8;"><b>&nbsp Check Availability</b></span><br>
+
+            <button type="button" class="btn text-light copyBtn" data-bs-toggle="modal" data-bs-target="#seasonalModal"
+                style="background-color: #c8a2c8;">
+                Copy List
+            </button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel d-none">Copied!</span>
+
+            <br><br>
+            <div class="modal fade" id="seasonalModal" tabindex="-1" aria-labelledby="seasonalModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom">
+                            <h5 class="modal-title" style="color: #c8a2c8;"><i>Seasonal Flowers</i></h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            Seasonal flower list copied!
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
                 </div>
-                <h3>Secure Booking</h3>
-                <p>Safe online reservation system</p>
             </div>
-            <div>
-                <div>
-                    <i class="fas fa-money-bill-wave"></i>
-                    <i class="fas fa-money-bill-wave" id="icon"></i>
+            <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;"
+                placeholder="Current seasonal flowers..."></textarea>
+        </div>
+        <hr>
+    </section>
+
+    <section>
+        <div class="container-fluid"
+            style="background-image: url(https://images.pexels.com/photos/931151/pexels-photo-931151.jpeg); height: 350px; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+        </div>
+    </section>
+
+    <section>
+        <div class="container-fluid rounded p-4 mt-5" style="background-color: #d4a5c1;">
+            <h3 class="text-light text-center"><i><b>..Our Most Popular Arrangements..</b></i></h3>
+        </div>
+        <div class="container my-5">
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                        <div class="p-2">
+                            <img src="https://images.pexels.com/photos/931164/pexels-photo-931164.jpeg"
+                                class="card-img-top" alt="Rose bouquet" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #8a6a8a;"><b><i>ENCHANTED ROSES</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"
+                                    style="background-color: #c8a2c8;">VIEW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                                A classic bouquet of deep red roses, symbolizing eternal love and passion. Perfect for
+                                romantic occasions.
+                            </p>
+                        </div>
+                    </div>
                 </div>
-                <h3>Ticket Guarantee</h3>
-                <p>Flexible rescheduling options</p>
+
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                        <div class="p-2">
+                            <img src="https://images.pexels.com/photos/1122639/pexels-photo-1122639.jpeg"
+                                class="card-img-top" alt="Spring mix" style="height: 250px; object-fit: cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #8a6a8a;"><b><i>SPRING MELODY</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"
+                                    style="background-color: #c8a2c8;">VIEW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                                A vibrant mix of tulips, daffodils, and hyacinths capturing the joyful essence of spring
+                                renewal.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                        <div class="p-2">
+                            <img src="https://images.pexels.com/photos/985265/pexels-photo-985265.jpeg"
+                                class="card-img-top" alt="Lily arrangement" style="height: 250px; object-fit: cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #8a6a8a;"><b><i>PURE ELEGANCE</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"
+                                    style="background-color: #c8a2c8;">VIEW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                                White lilies and orchids arranged with eucalyptus for a sophisticated, pure expression
+                                of sympathy or celebration.
+                            </p>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div>
-                <div>
-                    <i class="fas fa-user-clock"></i>
-                    <i class="fas fa-user-clock" id="icon"></i>
+
+            <div class="row g-4 mt-4 justify-content-center">
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                        <div class="p-2">
+                            <img src="https://images.pexels.com/photos/2063025/pexels-photo-2063025.jpeg"
+                                class="card-img-top" alt="Wildflower bouquet" style="height: 250px; object-fit: cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #8a6a8a;"><b><i>MEADOW WHISPERS</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"
+                                    style="background-color: #c8a2c8;">VIEW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                                A rustic wildflower bouquet featuring daisies, lavender, and baby's breath for a
+                                natural, countryside charm.
+                            </p>
+                        </div>
+                    </div>
                 </div>
-                <h3>Visitor Support</h3>
-                <p>Helpful staff throughout your visit</p>
+
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                        <div class="p-2">
+                            <img src="https://images.pexels.com/photos/985268/pexels-photo-985268.jpeg"
+                                class="card-img-top" alt="Succulent arrangement"
+                                style="height: 250px; object-fit: cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #8a6a8a;"><b><i>DESERT BLOOM</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"
+                                    style="background-color: #c8a2c8;">VIEW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                                A lasting arrangement of succulents and air plants in a stone container, perfect for
+                                low-maintenance beauty.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                        <div class="p-2">
+                            <img src="https://images.pexels.com/photos/1457801/pexels-photo-1457801.jpeg"
+                                class="card-img-top" alt="Sunflower bouquet" style="height: 250px; object-fit: cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #8a6a8a;"><b><i>SUNNY DISPOSITION</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"
+                                    style="background-color: #c8a2c8;">VIEW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                                Bright sunflowers with seasonal greens bring cheer and warmth to any room or occasion.
+                            </p>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div> <!-- /container access-sec6 -->
-    </section> <!-- /sec-6 -->
 
-    <!-- //////////////////////////////////////////////////// end section-six //////////////////////////////////////////////////// -->
+            <div class="row g-5 mt-4 justify-content-center">
+                <div class="col-sm-4 col-10 mb-5">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                        <div class="p-2">
+                            <img src="https://images.pexels.com/photos/985271/pexels-photo-985271.jpeg"
+                                class="card-img-top" alt="Orchid display" style="height: 250px; object-fit: cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #8a6a8a;"><b><i>TROPICAL ELEGANCE</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"
+                                    style="background-color: #c8a2c8;">VIEW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                                Exotic orchids and tropical foliage create a luxurious display of nature's most
+                                sophisticated blooms.
+                            </p>
+                        </div>
+                    </div>
+                </div>
 
-    <footer class="footer">
-        <div class="container footer-sec">
-            <div class="div1">
-                <div>
-                    <h2>Subscribe Newsletter</h2>
-                    <p>Subscribe newsletter to get updates on new animals and events.</p>
+                <div class="col-sm-4 col-10 mb-5">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                        <div class="p-2">
+                            <img src="https://images.pexels.com/photos/1457792/pexels-photo-1457792.jpeg"
+                                class="card-img-top" alt="Peony bouquet" style="height: 250px; object-fit: cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #8a6a8a;"><b><i>PEONY DREAMS</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"
+                                    style="background-color: #c8a2c8;">VIEW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                                Lush peonies in soft blush and white tones, symbolizing prosperity, romance, and happy
+                                marriage.
+                            </p>
+                        </div>
+                    </div>
                 </div>
-                <div class="send">
-                    <input type="email" placeholder="Enter Your Email">
-                    <a href="#" class="subscribe">Subscribe</a>
-                </div> <!-- /send -->
-                <div>
-                    <a href="#"><i class="fab fa-facebook"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-youtube"></i></a>
-                </div>
-            </div> <!-- /div1 -->
-            <div class="div2">
-                <a href="#"><img src="images/horizontal+logo-01.webp" alt="logo" width="230px" height="70px"
-                        alt="Wildlife Sanctuary Zoo"></a>
-                <div>
-                    <h3>Animal Exhibits</h3>
-                    <a href="#">African Safari</a>
-                    <a href="#">Jungle Habitat</a>
-                    <a href="#">Aquatic World</a>
-                    <a href="#">Reptile House</a>
-                    <a href="#">Bird Sanctuary</a>
-                </div>
-                <div>
-                    <h3>Visitor Info</h3>
-                    <a href="#">Hours & Tickets</a>
-                    <a href="#">Park Map</a>
-                    <a href="#">Animal Shows</a>
-                    <a href="#">Feeding Times</a>
-                    <a href="#">Special Events</a>
-                </div>
-                <div>
-                    <h3>Conservation</h3>
-                    <a href="#">Wildlife Protection</a>
-                    <a href="#">Research Programs</a>
-                    <a href="#">Education</a>
-                    <a href="#">Volunteer</a>
-                    <a href="#">Donate</a>
-                </div>
-                <div>
-                    <h3>Quick Links</h3>
-                    <a href="#">Plan Your Visit</a>
-                    <a href="#">Support</a>
-                    <a href="#">FAQ</a>
-                    <a href="#">Careers</a>
-                    <a href="#">About</a>
-                    <a href="#">Contact Us</a>
-                </div>
-            </div> <!-- /div2 -->
-            <div class="div3">
-                <p>
-                    Copyright &copy; 2025 All rights reserved | This template is made with <span><i
-                            class="fas fa-heart"></i></span> by <a href="#">Colorlib</a>
-                </p>
-            </div> <!-- /div3 -->
-        </div> <!-- /container footer-sec -->
-    </footer> <!-- /footer -->
+            </div>
+        </div>
+    </section>
 
-    <!-- //////////////////////////////////////////////////// end footer //////////////////////////////////////////////////// -->
+    <section>
+        <div class="container-fluid"
+            style="background-image: url(images/imge33.webp); height: 350px; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+        </div>
+        <hr>
+    </section>
 
+    <section>
+        <div class="container-fluid rounded py-4 " style="background-color: #d4a5c1;">
+            <h3 class="text-light text-center"><i><b>..Our Floral Design Team..</b></i></h3>
+        </div>
+        <div class="container 5  px-5 " style="margin-top: 80px;">
+            <div class="row justify-content-center" style="gap: 50px;">
+                <div class="col-sm-3 col-8">
+                    <div class="card bg-dark text-white custom-card" style="height: 250px;border-radius: 20px;">
+                        <img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg"
+                            class="card-img h-100" alt="Floral designer"
+                            style="border-radius: 20px; object-fit: cover;">
+                        <div class="card-img-overlay h-100"
+                            style="background-color: rgba(100, 80, 100, 0.7);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(255, 245, 250)"><b><i>Lead Floral
+                                        Artist</i></b></h5>
+                            <p class="card-text" style="color: rgb(255, 245, 250)">🕔 With us since 2020</p>
+                            <img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg"
+                                alt="Designer portrait"
+                                class="rounded-pill border border-2 border-white position-absolute"
+                                style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;" />
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 1rem;">Emma Rosewood</p>
+                                <p class="mb-0 fst-italic" style="font-size: 0.9rem;">Lead Floral Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-3 col-8">
+                    <div class="card bg-dark text-white custom-card" style="height: 250px;border-radius: 20px;">
+                        <img src="images/imgee22.jpg" class="card-img h-100" alt="Florist"
+                            style="border-radius: 20px; object-fit: cover;">
+                        <div class="card-img-overlay h-100"
+                            style="background-color: rgba(100, 80, 100, 0.7);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(255, 245, 250)"><b><i>Wedding
+                                        Specialist</i></b></h5>
+                            <p class="card-text" style="color: rgb(255, 245, 250)">🕔 With us since 2020</p>
+                            <img src="images/imgee22.jpg" alt="Florist portrait"
+                                class="rounded-pill border border-2 border-white position-absolute"
+                                style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;" />
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 1rem;">Lily Fernwood</p>
+                                <p class="mb-0 fst-italic" style="font-size: 0.9rem;">Wedding & Event Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-3 col-8">
+                    <div class="card bg-dark text-white custom-card" style="height: 250px;border-radius: 20px;">
+                        <img src="images/imggggg.jpg" class="card-img h-100" alt="Flower shop manager"
+                            style="border-radius: 20px; object-fit: cover;">
+                        <div class="card-img-overlay h-100"
+                            style="background-color: rgba(100, 80, 100, 0.7);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(255, 245, 250)"><b><i>Shop
+                                        Manager</i></b></h5>
+                            <p class="card-text" style="color: rgb(255, 245, 250)">🕔 With us since 2020</p>
+                            <img src="images/imgeeeeeeee.jpeg" alt="Manager portrait"
+                                class="rounded-pill border border-2 border-white position-absolute"
+                                style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;" />
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 1rem;">Zari Greenthumb</p>
+                                <p class="mb-0 fst-italic" style="font-size: 0.9rem;">Shop Manager & Buyer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h3 class="text-center" style="color:#8a6a8a ;margin-top: 100px;"><b><i>Florist's Journal</i></b></h3>
+        <div class="container-md wider-container px-0 px-md-3" style="margin-top: 40px;">
+            <div class="card mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                        <div class="special-image special-image1 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                        <div class="special-image special-image1 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title fs-3" style="color: #c8a2c8;"><b><i>Seasonal Flower Guide:
+                                        Spring</i></b></h3>
+                            <p class="card-text border-bottom d-inline-block border-4 pb-2"
+                                style="font-size: 12px; border-color: #c8a2c8 !important;">
+                                <b>Mon. March 15th 2026</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                                As winter fades, our greenhouse comes alive with the first signs of spring. This season
+                                brings tulips in every imaginable hue, fragrant hyacinths, and cheerful daffodils. Our
+                                designers are busy creating arrangements that capture the renewal and hope that spring
+                                embodies. We're particularly excited about the rare parrot tulips we've sourced from
+                                local growers - their fringed petals and vibrant color combinations are truly
+                                spectacular. Visit us this month to experience the joy of spring blooms and learn about
+                                our special workshops on creating your own seasonal arrangements.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                Spring brings tulips, hyacinths, and daffodils. Our designers create arrangements that
+                                capture renewal and hope. Visit for seasonal blooms and workshops.
+                            </p>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"
+                                style="background-color: #c8a2c8;">🌷
+                                Spring Guide</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"
+                                style="background-color: #c8a2c8;">🕔
+                                12 min read</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6"
+                                style="background-color: #c8a2c8;">📖
+                                Read Article</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3 w-100 px-2 "
+                style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);margin-top: 40px;">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4  order-1 order-md-1 d-none d-md-block clip-slant2">
+                        <div class="special-image special-image2 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                        <div class="special-image special-image2 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title fs-3" style="color: #c8a2c8;"><b><i>Wedding Flower Trends 2024</i></b>
+                            </h3>
+                            <p class="card-text border-bottom d-inline-block border-4 pb-2"
+                                style="font-size: 12px; border-color: #c8a2c8 !important;">
+                                <b>Fri. February 28th 2026</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                                This year's wedding floral trends embrace both romance and sustainability. Dried flower
+                                elements are being beautifully incorporated with fresh blooms for texture and longevity.
+                                Color palettes are shifting toward softer, more muted tones - think dusty pinks, creamy
+                                ivories, and sage greens. Cascading bouquets are making a comeback, but with a modern
+                                twist featuring unexpected elements like trailing amaranthus or jasmine vines. We're
+                                also seeing increased interest in locally-sourced, seasonal flowers that tell a story of
+                                place and time. Our design team has been experimenting with these trends and we're
+                                excited to share our favorite combinations in upcoming consultations.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                2026 wedding trends: dried flowers with fresh blooms, soft color palettes, cascading
+                                bouquets with modern twists, and locally-sourced seasonal flowers.
+                            </p>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"
+                                style="background-color: #c8a2c8;">💍
+                                Wedding Trends</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"
+                                style="background-color: #c8a2c8;">🕔
+                                18 min read</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6"
+                                style="background-color: #c8a2c8;">📖
+                                Read Article</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                        <div class="special-image special-image3 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                        <div class="special-image special-image3 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title fs-3" style="color: #c8a2c8;"><b><i>The Language of Flowers</i></b>
+                            </h3>
+                            <p class="card-text border-bottom d-inline-block border-4 pb-2"
+                                style="font-size: 12px; border-color: #c8a2c8 !important;">
+                                <b>Tue. January 16th 2026</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                                Floriography, or the language of flowers, is a centuries-old practice where different
+                                blooms carry specific meanings. Red roses universally symbolize love, but did you know
+                                that yellow roses can represent friendship or jealousy depending on context? Lavender
+                                signifies devotion, while sunflowers convey adoration. We're creating a series of
+                                arrangements based on these historical meanings - "Secret Admirer" with red tulips
+                                (declaration of love) and forget-me-nots (true love memories), "New Beginnings" with
+                                daisies (innocence) and ivy (fidelity). Understanding this language allows us to create
+                                bouquets that communicate heartfelt messages beyond their visual beauty.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                Floriography assigns meanings to flowers: red roses for love, lavender for devotion,
+                                sunflowers for adoration. We create arrangements based on these historical meanings.
+                            </p>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"
+                                style="background-color: #c8a2c8;">🌼
+                                Flower Language</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"
+                                style="background-color: #c8a2c8;">🕔
+                                22 min read</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6"
+                                style="background-color: #c8a2c8;">📖
+                                Read Article</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3 w-100 px-2 "
+                style="box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);margin-top: 40px;">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4  order-1 order-md-1 d-none d-md-block clip-slant2">
+                        <div class="special-image special-image4 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                        <div class="special-image special-image4 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title fs-3" style="color: #c8a2c8;"><b><i>Sustainable Floristry
+                                        Practices</i></b></h3>
+                            <p class="card-text border-bottom d-inline-block border-4 pb-2"
+                                style="font-size: 12px; border-color: #c8a2c8 !important;">
+                                <b>Mon. December 4th 2026</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                                At Bloom & Petal, we're committed to sustainable practices that honor both nature and
+                                community. We've transitioned to compostable wrapping materials, eliminated floral foam
+                                (replacing it with chicken wire and moss), and source over 80% of our flowers from local
+                                growers within a 100-mile radius. Our seasonal subscription model reduces waste by
+                                aligning with natural growing cycles. We're also implementing a "pot return" program for
+                                our potted plants and offering workshops on drying and preserving flowers to extend
+                                their life. These efforts not only reduce our environmental impact but also result in
+                                fresher, longer-lasting arrangements for our customers.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                We use compostable materials, avoid floral foam, source locally, offer seasonal
+                                subscriptions, and have a pot return program to practice sustainable floristry.
+                            </p>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"
+                                style="background-color: #c8a2c8;">♻️
+                                Sustainability</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"
+                                style="background-color: #c8a2c8;">🕔
+                                15 min read</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6"
+                                style="background-color: #c8a2c8;">📖
+                                Read Article</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container w-75" style="margin-top: 100px;">
+            <div class="row justify-content-center">
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary special-card2"
+                        style="width: 10rem;box-shadow: 7px 7px 10px 3px rgb(210, 190, 205);height: 180px;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color:#8a6a8a ;"><b><i>Monthly Subscription</i></b></h4>
+                            <img src="https://ff-florist.s3.amazonaws.com/s/thefloweralley/product/monthly-flower-subscription-3-months/product_photo/monthly-flower-subscription---3-months-large-136585b3b35df03a2b7da46b3590a240.webp"
+                                alt="Flower subscription" class="img-fluid d-block mx-auto "
+                                style="width: 70px; height: 70px;margin-top: 10px; object-fit: cover; ">
+                            <a href="#" class="d-inline-block mt-6" style="color: #c8a2c8;">Sign Up Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary special-card2"
+                        style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(210, 190, 205); height: 180px;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: #8a6a8a;">
+                                <b><i>Workshops</i></b>
+                            </h4>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXvE6UglNJzhY5489LJkYEXCC581ZMhgh-cg&s"
+                                alt="Flower workshop" class="img-fluid d-block mx-auto "
+                                style="width: 70px; height: 70px;margin-top: 16px; object-fit: cover; ">
+                            <a href="#" class="d-inline-block mt-3" style="color: #c8a2c8;">Book a Class</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary special-card2"
+                        style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(210, 190, 205); height: 180px;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: #8a6a8a;">
+                                <b><i>Wedding Consultations</i></b>
+                            </h4>
+                            <img src="https://engagedweddingplanneracademy.com/wp-content/uploads/2020/02/Initial-Wedding-Consultation-Planner-Kit-300x300.png"
+                                alt="Wedding flowers" class="img-fluid d-block mx-auto "
+                                style="width: 70px; height: 70px;margin-top: 16px; object-fit: cover; ">
+                            <a href="#" class="d-inline-block mt-6" style="color: #c8a2c8;">Schedule Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary special-card2"
+                        style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(210, 190, 205); height: 180px;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: #8a6a8a;">
+                                <b><i>Corporate Accounts</i></b>
+                            </h4>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZ103lUzQ2-HHObuuPWJzw5XJMiPy6lVKIQ&s"
+                                alt="Office flowers" class="img-fluid d-block mx-auto "
+                                style="width: 70px; height: 70px;margin-top: 16px; object-fit: cover; ">
+                            <a href="#" class="d-inline-block mt-6" style="color: #c8a2c8;">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container-fluid" style="margin-top: 100px; background-color: #8a6a8a;">
+            <br>
+            <hr>
+            <div class="container py-3 d-none d-sm-block">
+                <div class="row text-center align-items-center mb-2">
+                    <div class="col-sm-4">
+                        <img src="https://images.pexels.com/photos/931177/pexels-photo-931177.jpeg"
+                            alt="Bloom & Petal logo"
+                            style="width:100px;height:100px; object-fit: cover; border-radius: 50%;">
+                        <div class="fs-5" style="color:rgb(255, 245, 250); margin-top:10px;">
+                            <b><i>Bloom & Petal</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="https://img.freepik.com/free-photo/global-position-system-navigation-direction_53876-23402.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Flower logo" style="width:100px;height:100px; object-fit: cover; border-radius: 50%;">
+                        <div class="fs-5" style="color:rgb(255, 245, 250); margin-top:10px;">
+                            <b><i>Our Locations</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="images/promise.webp" alt="Florist logo"
+                            style="width:100px;height:100px; object-fit: cover; border-radius: 50%;">
+                        <div class="fs-5" style="color:rgb(255, 245, 250); margin-top:10px;">
+                            <b><i>Our Promise</i></b>
+                        </div>
+                    </div>
+                </div>
+                <hr style="border-color:#9d7f9d; margin: 8px 0;">
+                <div class="row text-center mt-2">
+                    <div class="col-sm-4">
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">Tel: 555-123-BLOOM</p>
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">123 Petal Lane, Floraville</p>
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">Email: hello@bloomandpetal.com</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">Mon-Fri: 9am-7pm</p>
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">Sat: 9am-6pm</p>
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">Sun: 10am-4pm</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">Fresh Flowers Daily</p>
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">Sustainable Practices</p>
+                        <p style="color:rgb(255, 245, 250); margin:2px 0;">Locally Sourced When Possible</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container py-4 d-block d-sm-none">
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="https://images.pexels.com/photos/931177/pexels-photo-931177.jpeg"
+                            alt="Bloom & Petal logo"
+                            style="width:100px;height:100px; object-fit: cover; border-radius: 50%;">
+                        <div class="fs-5" style="color:rgb(255, 245, 250); margin-top:10px;">
+                            <b><i>Bloom & Petal</i></b>
+                        </div>
+                        <p style="color:rgb(255, 245, 250); margin-top:8px;">Tel: 555-123-BLOOM</p>
+                        <p style="color:rgb(255, 245, 250);">123 Petal Lane, Floraville</p>
+                        <p style="color:rgb(255, 245, 250);">Email: hello@bloomandpetal.com</p>
+                        <hr style="border-color:#9d7f9d;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="https://img.freepik.com/free-photo/global-position-system-navigation-direction_53876-23402.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Flower logo" style="width:100px;height:100px; object-fit: cover; border-radius: 50%;">
+                        <div class="fs-5" style="color:rgb(255, 245, 250); margin-top:10px;">
+                            <b><i>Our Locations</i></b>
+                        </div>
+                        <p style="color:rgb(255, 245, 250); margin-top:8px;">Mon-Fri: 9am-7pm</p>
+                        <p style="color:rgb(255, 245, 250);">Sat: 9am-6pm</p>
+                        <p style="color:rgb(255, 245, 250);">Sun: 10am-4pm</p>
+                        <hr style="border-color:#9d7f9d;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/promise.webp" alt="Florist logo"
+                            style="width:100px;height:100px; object-fit: cover; border-radius: 50%;">
+                        <div class="fs-5" style="color:rgb(255, 245, 250); margin-top:10px;">
+                            <b><i>Our Promise</i></b>
+                        </div>
+                        <p style="color:rgb(255, 245, 250); margin-top:8px;">Fresh Flowers Daily</p>
+                        <p style="color:rgb(255, 245, 250);">Sustainable Practices</p>
+                        <p style="color:rgb(255, 245, 250);">Locally Sourced When Possible</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin:10px 0;">
+            <h5 class="text-center" style="margin: 0; color: #f8f5f0;">
+                <b>© 2026 Bloom & Petal. All Rights Reserved. Designed With 💐 by Our Floral Team</b>
+            </h5><br>
+        </div>
+    </footer>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
